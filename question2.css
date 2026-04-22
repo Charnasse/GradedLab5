@@ -1,0 +1,97 @@
+.heading{
+    border: solid black 3px;
+    width: 45%;
+    margin-left: 50px;
+    padding-left: 30px;
+}
+.surnameLabel{
+    border: solid black 3px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+
+}
+
+.fontLabel{
+    margin-left: 20px;
+    margin-right: 50px;
+}
+
+#font{
+    border: solid black;
+    width: fit-content;
+}
+.positionLable{
+    margin-left: 20px;
+}
+
+#sequential{
+    border: solid rgb(52, 49, 49) 2px;
+}
+#random{
+    border: solid black 2px;
+}
+
+
+
+.radio-group {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  background: #fdfdfd;
+}
+
+.radio-group span {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.radio-group span {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+
+
+div {
+  margin: 10px 0;
+}
+
+input[type="radio"] {
+  margin-left: 10px;
+}
+
+
+button {
+  background-color: #28a745;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 150px;
+}
+
+.color{
+    border: solid black;
+    padding: 5px;
+    padding-left: 20px;
+
+}
+
+
+#output {
+  position: relative;
+  width: 400px;
+  height: 200px;
+  border: solid orangered 3px;
+  margin: 20px auto;
+  overflow: hidden;
+}
+
+
+.go{
+    display: flex;
+}

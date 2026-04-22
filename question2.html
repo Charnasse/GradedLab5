@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>African Surnames Blender</title>
+  <link rel="stylesheet" href="question2.css" />
+  
+  <script src="question2.js" defer></script>
+</head>
+<body>
+  <h1 class="heading">Mr. Surname Blender</h1>
+
+  <div>
+    <span class="surnameLabel">Surname:</span>
+    <input id="surname" type="text" size="20" />
+  </div>
+
+  <div>
+    <span class="fontLabel">Font:</span>
+    <select id="font">
+      <option>Arial</option>
+      <option>Verdana</option>
+      <option>Times New Roman</option>
+      <option>Comic Sans MS</option>
+    </select>
+  </div>
+
+  <div>
+    <span class="positionLable">Position:</span>
+    <input id="sequential" name="pos" type="radio" value="seq" checked /> Sequential
+    <input id="random" name="pos" type="radio" value="rand" /> Random
+    <input id="reverse" name="pos" type="radio" value="rev" /> Reverse
+  </div>
+
+  <div>
+    <span class="color">Color:</span>
+    <select id="color">
+      <option value="black">Black</option>
+      <option value="red">Red</option>
+      <option value="blue">Blue</option>
+      <option value="green">Green</option>
+    </select>
+  </div>
+
+  <div>
+    <span>Font size:</span>
+    <input id="fontSize" type="number" value="16" placeholder="font size" />
+  </div>
+
+  <div>
+    <label>Letter spacing:</label>
+    <input id="spacing" type="range" min="5" max="40" value="15" />
+  </div>
+
+  <div>
+    <label>Letter size:</label>
+    <input id="sizeSlider" type="range" min="10" max="40" value="16" />
+  </div>
+
+  <div>
+    <input type="color" id="colorPicker" value="#000000" />
+  </div>
+
+  <div class="go">
+    <p>GO</p>
+    <button id="blend-btn">Blend Now</button>
+  </div>
+
+  <div id="output" style="position:relative; width:400px; height:200px; border:1px solid #ccc; margin-top:20px;">
+    
+  </div>
+</body>
+</html>
